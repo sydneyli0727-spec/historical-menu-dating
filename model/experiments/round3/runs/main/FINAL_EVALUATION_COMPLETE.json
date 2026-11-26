@@ -1,0 +1,11 @@
+{
+  "completed_utc": "2026-11-08T08:04:32.069910+00:00",
+  "test_n": 3389,
+  "final_train_n": 13551,
+  "model_comparison_sha256": "2d28dec1b06dba2005eb681cfb5ff62fa98557d0102a168f38041e78cb067db7",
+  "model_freeze_sha256": "537c4563400c60d9221dd5c7bce04a6d978bca32cb66455967d12ddcf8a47790",
+  "selection_sha256": "08b97fe2850bc8419ccabac9faabf9b5226ce77de879f812cd36779698d278ea",
+  "models_unchanged": true,
+  "parameter_changes_after_evaluation": false,
+  "interpretation": "Descriptive frozen comparison on previously inspected legacy test. Location subset is a string-name proxy, not strict independent institution evaluation."
+}

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+generated/
+*.joblib
+model/data/raw/*.csv
+model/data/processed/*.gz

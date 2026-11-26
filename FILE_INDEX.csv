@@ -1,0 +1,153 @@
+path,purpose,bytes,sha256
+data_preparation/rebuild_grouped_split.py,Replay the outer five-fold and inner four-fold assignments used by the legacy split.,1300,46ac4b0cb7db63b68e28dd874f2ce60947e295bd969f0217487d6b4b4cbc7b25
+data_preparation/rebuild_menu_dataset.py,Rebuild the six-period model table from four NYPL CSVs and the frozen duplicate-edge audit.,3964,28eeb18f6ccd6fcd1a6830f612fcc444bfe8f29d642aae01de7204f583b5c85e
+model/data/audit/duplicate_group_edges.csv,duplicate group edges.csv,180929,f8153ebf63ad46d731b9dba265ea411bfc16c8f46ed6d5175d0592aa71f84aaa
+model/data/processed/menus_model.csv.gz,menus model.csv.gz,7856718,e87ccfd9c05d4f52088a43c9915e707ab8209248fecf60423886e72c7f43297c
+model/data/raw/Dish.csv,NYPL raw source: Dish.csv,26771092,5e2e0bb892fc0983c75e5c8910e16230b1e225d22b48fb54e03dca297be81f6d
+model/data/raw/download_manifest.json,NYPL raw source: download_manifest.json,1647,ccab4b1a893c2ca723dd3fd86244a4f7222c5a492a6d4dd1e333a9b066bcb3eb
+model/data/raw/Menu.csv,NYPL raw source: Menu.csv,3235982,dce1c4e00c2ac6c549bd8f3d6434d6a26c4ab84efbc130f53b50595c7a6d6fef
+model/data/raw/MenuItem.csv,NYPL raw source: MenuItem.csv,118648263,8165494a8302c8142d390ddff85bdc0375e08b8941f2c8e7ff79c4a2cc09bcdc
+model/data/raw/MenuPage.csv,NYPL raw source: MenuPage.csv,4671001,a08d4c483b72408befda503043b19d92e2918fa4b294cce2d53055ba7ac75461
+model/experiments/round3/code/common.py,Shared Round 3 utilities. All generated files stay below experiments/round3.,5081,849fc12e42beef10005098f3959e765bd015ca2f3eed7130350d6865012336a8
+model/experiments/round3/code/evaluate.py,One final evaluation after model freeze. No training or parameter selection.,9995,bc48727b2b4564c17219ef205d9d2b43d011f3eb6911c8b05e53ddf8fb63be4f
+model/experiments/round3/code/freeze.py,"Freeze actual splits, CV folds, source hashes and protocol before training.",3544,08f8778c5560756567baaa06dc17e5a7083b602a9efe2e737ecf699074c03e59
+model/experiments/round3/code/predict.py,Predict a provisional historical period with a saved Round 3 model.,1530,fe3c74104a072bc97f0cff52d75c1d42eeb0ce131398468079ad74bd766267a5
+model/experiments/round3/code/report.py,Assemble Round 3 report and CSV handoff from already evaluated artifacts.,23288,392bb4eea5319b2a7569e06592bacddd293e498a2928bab6dd9d59acd1ec6c1f
+model/experiments/round3/code/run_all.py,Reproduce all phases in a NEW run directory; never overwrites earlier runs.,680,e961df1b18a42373f8fea22ce8d357ab749e2a9fee639ec80ee1edf6113e607e
+model/experiments/round3/code/train.py,"CV + validation selection, then refit frozen systems. Never evaluates test.",10519,1800f7f153187edecfc3d2fd659bdccafb2319c873feaabec05ad156db4cec91
+model/experiments/round3/code/verify.py,"Check saved artifacts against actual inputs, predictions and model IDF.",7841,843f3d3380ab9c97cf94892c23091bf2901348b7331287964a0e6166420ee208
+model/experiments/round3/protocol.json,protocol.json,2047,4103fb77c5dedd6106d6181938ea73c7d741e8ea047aeb214b917feec87d2f1d
+model/experiments/round3/README.md,README.md,5025,7e60cfffeba995c668c2d9d42a79397f604c7ee7d4b6254961b16c016196ddc4
+model/experiments/round3/runs/main/analysis/B0_seen_normalized_location_per_class.csv,"Error, feature or subgroup diagnostic: B0 seen normalized location per class.csv",219,fdf573ae210ea9bed08795715d584b2b204617c4878193fe7fa9cb38584c2b0d
+model/experiments/round3/runs/main/analysis/B0_unknown_location_per_class.csv,"Error, feature or subgroup diagnostic: B0 unknown location per class.csv",188,a4705664880bae20c07b21ff14e6a4b7313489b9dfe5353c86c3a177f52237c2
+model/experiments/round3/runs/main/analysis/B0_unseen_normalized_location_per_class.csv,"Error, feature or subgroup diagnostic: B0 unseen normalized location per class.csv",216,ba5bd7c57972f6a0b104ff6d793430c93dfb89537c874aba50bd3ddb7349b35a
+model/experiments/round3/runs/main/analysis/error_examples_by_class.csv,"Error, feature or subgroup diagnostic: error examples by class.csv",35959,eb80d5dfb8ccefa7c79e179f5806f070a14da1fd8e64dcd165488409ac2a17bd
+model/experiments/round3/runs/main/analysis/learning_model_disagreements.csv,"Error, feature or subgroup diagnostic: learning model disagreements.csv",25286,e0161250827d8f7af7faf8a9384abb4d36be60a44ba999dc205af1b20d7946d3
+model/experiments/round3/runs/main/analysis/location_proxy_comparison.csv,"Error, feature or subgroup diagnostic: location proxy comparison.csv",1112,a0568ba34063cb17dcbca46ce28fd35bc33b6c9ab5d03d78bc74475bbc71977e
+model/experiments/round3/runs/main/analysis/location_proxy_comparison_validated.csv,"Error, feature or subgroup diagnostic: location proxy comparison validated.csv",990,17faf227a54b7148a180589a7d6868d97e0a0cbc40da5902a5a2d0b6a313c1c6
+model/experiments/round3/runs/main/analysis/M1_example_feature_contributions.csv,"Error, feature or subgroup diagnostic: M1 example feature contributions.csv",25569,127db61f392a8d4dfa9230c72eaf2701bfe16781a9babcfa332e346ab38823bc
+model/experiments/round3/runs/main/analysis/M1_seen_normalized_location_per_class.csv,"Error, feature or subgroup diagnostic: M1 seen normalized location per class.csv",454,3dbd134250028f41574b32bece61a0163cd6a2a370a41a3b4686410c01ac757f
+model/experiments/round3/runs/main/analysis/M1_top_features.csv,"Error, feature or subgroup diagnostic: M1 top features.csv",15083,79904a23fb8dad3d725c8aecbb4e64c956e0017da64cc9924acdef1575647da4
+model/experiments/round3/runs/main/analysis/M1_unknown_location_per_class.csv,"Error, feature or subgroup diagnostic: M1 unknown location per class.csv",237,a9aea2010c57d0795707fb5b9e14b78b08dfa0c2aff6fbcceec3568d3cd819e3
+model/experiments/round3/runs/main/analysis/M1_unseen_normalized_location_per_class.csv,"Error, feature or subgroup diagnostic: M1 unseen normalized location per class.csv",458,85c966c344d1b0acaf725ee357fad012252fbfe00e04eab6b6fe7235b6272cac
+model/experiments/round3/runs/main/analysis/M2_example_feature_contributions.csv,"Error, feature or subgroup diagnostic: M2 example feature contributions.csv",25380,73aac82ff23122337cb7a8cfa906ec7bd9b14d0dec4dea373a8e74ce9f0d318d
+model/experiments/round3/runs/main/analysis/M2_seen_normalized_location_per_class.csv,"Error, feature or subgroup diagnostic: M2 seen normalized location per class.csv",444,8276fbaefcd9aa252db8a641f4803206e86bb79a1f1647f4e77d990a611b9ff7
+model/experiments/round3/runs/main/analysis/M2_top_features.csv,"Error, feature or subgroup diagnostic: M2 top features.csv",15037,ccad8888f5d9a01731f12060bfed7168af5b86655851e09b57abc07a4bb86410
+model/experiments/round3/runs/main/analysis/M2_unknown_location_per_class.csv,"Error, feature or subgroup diagnostic: M2 unknown location per class.csv",237,a9aea2010c57d0795707fb5b9e14b78b08dfa0c2aff6fbcceec3568d3cd819e3
+model/experiments/round3/runs/main/analysis/M2_unseen_normalized_location_per_class.csv,"Error, feature or subgroup diagnostic: M2 unseen normalized location per class.csv",442,672f5b9a3c25989003072dd108a012387215652a643798367624b888505ab886
+model/experiments/round3/runs/main/analysis/M3_example_feature_contributions.csv,"Error, feature or subgroup diagnostic: M3 example feature contributions.csv",25139,b9e85f9676fc3629104169ecf6f08c629b7ea5e10b78635c31a574a8cc723cd7
+model/experiments/round3/runs/main/analysis/M3_seen_normalized_location_per_class.csv,"Error, feature or subgroup diagnostic: M3 seen normalized location per class.csv",442,e5b9619419d4cdc3f7ac683660529f9ab026e4d6cc8bf1d3a3d985ffcdb7b17d
+model/experiments/round3/runs/main/analysis/M3_top_features.csv,"Error, feature or subgroup diagnostic: M3 top features.csv",14362,5de0cd74fe04b83fcf07302710d56e945dbf2b5d4f4f67189f0a9ac307bfc67d
+model/experiments/round3/runs/main/analysis/M3_unknown_location_per_class.csv,"Error, feature or subgroup diagnostic: M3 unknown location per class.csv",252,1f6864ce67d820ffe0e7346872f9725c57604b069ca4f523ef77ee6ad37e7426
+model/experiments/round3/runs/main/analysis/M3_unseen_normalized_location_per_class.csv,"Error, feature or subgroup diagnostic: M3 unseen normalized location per class.csv",435,f348026e24a378e1776052f6d68305c49dd00b4c5e3b120a589aa52d05c6fe05
+model/experiments/round3/runs/main/analysis/paired_error_counts.csv,"Error, feature or subgroup diagnostic: paired error counts.csv",177,d78959a75f1756e528a01495505b2ae8253426ccf81d55e0e05ab69da6a5d6f4
+model/experiments/round3/runs/main/analysis/subset_metric_validation.json,"Error, feature or subgroup diagnostic: subset metric validation.json",330,ca044eb09fb932610bd35f258c1b3caef13b177a464445db09eb04eff489b9eb
+model/experiments/round3/runs/main/analysis/test_errors_all.csv,"Error, feature or subgroup diagnostic: test errors all.csv",2191138,d22344021591a661063b157d357f72f38ba2cb782ca64d25a6689cfdb263e60a
+model/experiments/round3/runs/main/analysis/test_location_proxy_membership.csv,"Error, feature or subgroup diagnostic: test location proxy membership.csv",132771,e3e2ad7fc6ecdfd2e6b4785a20a4f96a9daa8caad67ab8f50a71f1c761193b60
+model/experiments/round3/runs/main/code_manifest.json,code manifest.json,678,d596a9b4aec88212d0ddc6b274101c45279fd3a44383d116435da93d3839b922
+model/experiments/round3/runs/main/cv_folds.csv,cv folds.csv,91483,e0fe3fee1d5743eb805dc6f40c2a0511324016ca097b73516aaf13d31cfe7ec5
+model/experiments/round3/runs/main/environment.json,environment.json,473,32322b9f46facba66c4d8576ef34433d94652954294e988c4bcc1b9bd72844f9
+model/experiments/round3/runs/main/evaluation/all_models_per_class.csv,Final legacy-test evaluation: all models per class.csv,1563,2883bf16901ff94557eb2e8880346264b6ad99cdb508fcc9d06774640b26d13c
+model/experiments/round3/runs/main/evaluation/B0_confusion_matrix.csv,Final legacy-test evaluation: B0 confusion matrix.csv,202,97c86defe6df5e6a941a1933c503fcf467fac99b8175ecdfce0a6dc20c51aea8
+model/experiments/round3/runs/main/evaluation/B0_per_class.csv,Final legacy-test evaluation: B0 per class.csv,245,c3a1b779d5e1a0a93df312d645df8ca8de264db84b1f8e89959e5f49a40c17ca
+model/experiments/round3/runs/main/evaluation/B0_predictions.csv,Final legacy-test evaluation: B0 predictions.csv,254794,ba42aee6ec887c7999996ab7903460a5c92ba12e41c185da3404bf53d028c139
+model/experiments/round3/runs/main/evaluation/confusion_matrices_long.csv,Final legacy-test evaluation: confusion matrices long.csv,3358,18c2372285d6caa15c80da141f7b206548f2e93a47a0ff4dd69f3ef98be85ffd
+model/experiments/round3/runs/main/evaluation/M1_confusion_matrix.csv,Final legacy-test evaluation: M1 confusion matrix.csv,218,55e9dda33ef2f055a82729796e784a0683bcb79aca4d7ce17c4019a7797f08c8
+model/experiments/round3/runs/main/evaluation/M1_per_class.csv,Final legacy-test evaluation: M1 per class.csv,483,300bc8ddc5d958aaf0acab7ae985334b6120fbaa72a758df55f944f51f850161
+model/experiments/round3/runs/main/evaluation/M1_predictions.csv,Final legacy-test evaluation: M1 predictions.csv,257705,80a195a40e0276a0c018cd187c356c8281ea3a6bf18642846ab59ffbc5f019cd
+model/experiments/round3/runs/main/evaluation/M2_confusion_matrix.csv,Final legacy-test evaluation: M2 confusion matrix.csv,216,77442da928c1b907e21aaa9bb77c19c04951d776ee79e605a63cb7a93b1f1c83
+model/experiments/round3/runs/main/evaluation/M2_per_class.csv,Final legacy-test evaluation: M2 per class.csv,485,a28823b9187692a2eb7c1f5b340aeda75041cd403d5341c423e69e9816311edd
+model/experiments/round3/runs/main/evaluation/M2_predictions.csv,Final legacy-test evaluation: M2 predictions.csv,257915,d1c9b1e6fe88fd15e04cfbf39e53004720ebdb3f43ab90e2a4e9ffa37e08f2c9
+model/experiments/round3/runs/main/evaluation/M3_confusion_matrix.csv,Final legacy-test evaluation: M3 confusion matrix.csv,217,19dc83f6135e6d0fb7aa4fcdf3b5d2f2a84e98d753b747d83e67251f0d4d0829
+model/experiments/round3/runs/main/evaluation/M3_per_class.csv,Final legacy-test evaluation: M3 per class.csv,485,8a110d67f08845b1a3859a7237d46933d596017618ebe28a24b0788bf9b143d3
+model/experiments/round3/runs/main/evaluation/M3_predictions.csv,Final legacy-test evaluation: M3 predictions.csv,257632,b5770db04b35ebbd1dfec73f90aed7289167499c4c93aa9ae545cead6140a6bb
+model/experiments/round3/runs/main/evaluation/model_comparison.csv,Final legacy-test evaluation: model comparison.csv,653,2d28dec1b06dba2005eb681cfb5ff62fa98557d0102a168f38041e78cb067db7
+model/experiments/round3/runs/main/examples/menu_12463_dishes.txt,menu 12463 dishes.txt,1171,0ad90c97283adf57d08d70c46e03f339b99561ed8d37f146cbe409aa698ceb63
+model/experiments/round3/runs/main/FINAL_EVALUATION_COMPLETE.json,FINAL EVALUATION COMPLETE.json,643,ee14a9eb469dedfc773a3be5e2dd79db938275ed3460f65c56456cb4c0b21f7f
+model/experiments/round3/runs/main/FINAL_EVALUATION_LOCK.json,FINAL EVALUATION LOCK.json,230,1574041cfa2b9429a0a249e610d8cda6c806e81ff4eb2f2245f22673f6e9de88
+model/experiments/round3/runs/main/final_training_resources.csv,final training resources.csv,743,9dcdb48ae2565d56bc61ebef16f10dfe2bf40cb0af37deab3913a235da110102
+model/experiments/round3/runs/main/frozen_config.json,frozen config.json,2567,78226011e9117425de0ba1d731d3613d442da8e7ff3bc32550381dd8b880f1d7
+model/experiments/round3/runs/main/handoff/confusion_matrices_long.csv,Results for figures and report: confusion matrices long.csv,3361,66ebefddc42b2a2f99bdbf6ee5c3bfd4f49438dfdee45031a514d6f82ccfcf28
+model/experiments/round3/runs/main/handoff/cv_summary.csv,Results for figures and report: cv summary.csv,1177,face15e98dca20c9b66050d73aaa0851eb07cf846b016d7e3bf34163aabd6aa3
+model/experiments/round3/runs/main/handoff/error_examples.csv,Results for figures and report: error examples.csv,35956,a7849c5b02659ab0100e88c377b5b8d374a998474ecfd9cad23619911ff5301a
+model/experiments/round3/runs/main/handoff/example_feature_contributions.csv,Results for figures and report: example feature contributions.csv,74156,f713070719cbf5a8b876e0331cffc69cce3dcdaa4ed010cc313a62254295b47d
+model/experiments/round3/runs/main/handoff/HANDOFF_NOTES_ZH.md,Results for figures and report: HANDOFF NOTES ZH.md,1434,9dc14e7a0e83ad054c9aea01681e11e28b66630c622c148badb0fea58c9b3035
+model/experiments/round3/runs/main/handoff/location_proxy_comparison.csv,Results for figures and report: location proxy comparison.csv,993,345772865e7f87baa6dd2860fbae22af9e3c5214e2c78de5e57c8327c3b3e8c6
+model/experiments/round3/runs/main/handoff/metrics_long_for_presentation.csv,Results for figures and report: metrics long for presentation.csv,3967,38ea5b15957f53909ebb87c9b64c5c173052ac91e97d5c0320e6962ab201d90b
+model/experiments/round3/runs/main/handoff/model_comparison_test.csv,Results for figures and report: model comparison test.csv,830,b127df632e12808fb3f6a87067fc39a1f5419e7ae76bc71a40acf42aaa170f4f
+model/experiments/round3/runs/main/handoff/model_comparison_validation.csv,Results for figures and report: model comparison validation.csv,509,5905131d1b5c8d09776d0caf422bc87a81d2bf2ae4527a1835861e0ee2bfbd97
+model/experiments/round3/runs/main/handoff/model_disagreements.csv,Results for figures and report: model disagreements.csv,25289,42758d6440c22a8e768a0e1dc79ffa5bda08eb1ae7676198426005fc4e549995
+model/experiments/round3/runs/main/handoff/paired_error_counts.csv,Results for figures and report: paired error counts.csv,180,3e89f1377a9c39385700e956fb312ef36ef2e63d07bab10cd131d092d0f4023b
+model/experiments/round3/runs/main/handoff/per_class_metrics.csv,Results for figures and report: per class metrics.csv,1566,17c87537434de93482f9d2da74f813c30dc0b65ea8b8d54783ce337375d33054
+model/experiments/round3/runs/main/handoff/top_confusions.csv,Results for figures and report: top confusions.csv,484,fac650361cd0465cebd431bfd48314ffbd86467708ff816fdc0d0f2394f32ca9
+model/experiments/round3/runs/main/handoff/top_features.csv,Results for figures and report: top features.csv,43590,820d8d0ba827383edab3cecc2bb67e3809871cf9da14ed30f7f4cd507c34fd69
+model/experiments/round3/runs/main/MODEL_FREEZE.json,MODEL FREEZE.json,674,537c4563400c60d9221dd5c7bce04a6d978bca32cb66455967d12ddcf8a47790
+model/experiments/round3/runs/main/models/B0.joblib,Final trained model: B0,636,745ab5faad33e693e8ba33379ea24a417de88917c7d02f59d71a03fb08e0c2a7
+model/experiments/round3/runs/main/models/M1.joblib,Final trained model: M1,923043,d8bf7878f3e6c079c48af30e43bb0ac6014ba4587821ca56e202bb7bf85eece2
+model/experiments/round3/runs/main/models/M2.joblib,Final trained model: M2,982960,ade3f2fabb8459d280bc91a327574bf7ee8c3a0a72527b91975e55776418c1be
+model/experiments/round3/runs/main/models/M3.joblib,Final trained model: M3,4099645,a32f81fa218fbdea6b4a0de6daaf4bbb9a74439883eeb4bb41fefcd6845846f6
+model/experiments/round3/runs/main/report_build.json,report build.json,268,5fdc575827679590d74b2601cb9d6b4f718f32b259cdf8bdb3d0b6c4199a20ec
+model/experiments/round3/runs/main/requirements-observed.txt,requirements-observed.txt,118,e1189fc031660bf27a639baf957e4fdd199bbdb81df14961c8b1b8ad99237343
+model/experiments/round3/runs/main/ROUND3_REPORT_ZH.md,ROUND3 REPORT ZH.md,16490,8935e3136561f755df6c958c2324cd6c6d89d298031a5164e33d6f2abcb2f8e3
+model/experiments/round3/runs/main/selection/cv_fold_metrics.csv,Training CV / validation selection record: cv fold metrics.csv,4156,5c39a2d4d6c5f426025837d0e75d467ba43746bbc21ee30a9372f632628ce9e4
+model/experiments/round3/runs/main/selection/cv_out_of_fold_predictions.csv.gz,Training CV / validation selection record: cv out of fold predictions.csv.gz,294401,cf33d584038e74cdd4b84eadbac8cc4de0cf6310780aeaac2bfc4663744acd28
+model/experiments/round3/runs/main/selection/cv_summary.csv,Training CV / validation selection record: cv summary.csv,1202,5c568f6ac307692681d6aca7e8ff939de880fb2512c711e6429640ea98decbd2
+model/experiments/round3/runs/main/selection/feature_fit_audit.csv,Training CV / validation selection record: feature fit audit.csv,1955,0d6df2715444e6b4434a20a834727d05f219588ec41790a85d252f2e159aaee5
+model/experiments/round3/runs/main/selection/progress.jsonl,Training CV / validation selection record: progress.jsonl,9386,73f55c87982cc630be907dd413cd523c4c29c0380d5c487ba2b3bddebda1d782
+model/experiments/round3/runs/main/selection/selected_configurations.json,Training CV / validation selection record: selected configurations.json,1183,08b97fe2850bc8419ccabac9faabf9b5226ce77de879f812cd36779698d278ea
+model/experiments/round3/runs/main/selection/validation/B0_confusion_matrix.csv,Training CV / validation selection record: B0 confusion matrix.csv,202,979c7146dac63caf113ccc187d166ad844aeca0236fb044aafb08d78e78a46c4
+model/experiments/round3/runs/main/selection/validation/B0_per_class.csv,Training CV / validation selection record: B0 per class.csv,246,466cdce76fc2c1e15cb08dac605d0d119c2e3d66a43c6b490839b344c9c40d03
+model/experiments/round3/runs/main/selection/validation/B0_predictions.csv,Training CV / validation selection record: B0 predictions.csv,253415,adf5fa3689944a05567b7441c54e08da5890c6345ba56fb832f53295ae7b42bf
+model/experiments/round3/runs/main/selection/validation/M1_confusion_matrix.csv,Training CV / validation selection record: M1 confusion matrix.csv,216,a33cbb179760cf78559b093cea223bf953666169108c96d997d01579b6fcc8fa
+model/experiments/round3/runs/main/selection/validation/M1_per_class.csv,Training CV / validation selection record: M1 per class.csv,469,f8e2bda5123ea0638c79468ca3f1f0aa912d1c9306e13e9969ee539f71a07f7f
+model/experiments/round3/runs/main/selection/validation/M1_predictions.csv,Training CV / validation selection record: M1 predictions.csv,256333,b5a8c77e446ee283589b6034fab528c7630289f30c491a814c01763c1cf59645
+model/experiments/round3/runs/main/selection/validation/M2_confusion_matrix.csv,Training CV / validation selection record: M2 confusion matrix.csv,216,631d472482fd1f3783ac0d7c0e591709276e5f9b214630056812a1274da68b40
+model/experiments/round3/runs/main/selection/validation/M2_per_class.csv,Training CV / validation selection record: M2 per class.csv,471,f61d64dffa2ccf91f2b3f74a5b3d806fbe2436aaadedd9e724997609e8476cd6
+model/experiments/round3/runs/main/selection/validation/M2_predictions.csv,Training CV / validation selection record: M2 predictions.csv,256574,8bde6144efcbf55c692e2083ef33536de0fc92d74d992dfab59994be89dadf20
+model/experiments/round3/runs/main/selection/validation/M3_confusion_matrix.csv,Training CV / validation selection record: M3 confusion matrix.csv,217,b5d3abada165c649f9d48ef5ae39d3bd0c931df1303434b700ce3a0fafcef842
+model/experiments/round3/runs/main/selection/validation/M3_per_class.csv,Training CV / validation selection record: M3 per class.csv,482,dbc05378d4fcfc0472326018f85384fb878ce69b8454f8e8ebe91a078d6a887b
+model/experiments/round3/runs/main/selection/validation/M3_predictions.csv,Training CV / validation selection record: M3 predictions.csv,256304,239036379139b98474ae4f5e94ad303f19c8eb5aeca1d59f43cf87c9aa4d2705
+model/experiments/round3/runs/main/selection/validation_comparison.csv,Training CV / validation selection record: validation comparison.csv,511,85897f47f034bea3ebf16d44c4044eba871b2b2bb183d189c31beb6354e964e1
+model/experiments/round3/runs/main/source_manifest.json,source manifest.json,8344,f3bc62a6b387c041e81e4047db8981c075376f43ea7c92911bfef717d5115826
+model/experiments/round3/runs/main/split_assignments.csv,split assignments.csv,1660336,c8b7017cee07f37b7f1026cf90920aa505741decd06708bd633ee73582cec474
+model/experiments/round3/runs/main/split_class_counts.csv,split class counts.csv,174,4dfc79ccba51901b73cf692583debb378979a29d62421e14ba07baeeae04a8b0
+model/experiments/round3/runs/main/threadpools_refit.json,threadpools refit.json,561,fb6459299aa01728fdc9acd907b67c2c8adbebce58d3af69735cba721b5de73a
+model/experiments/round3/runs/main/threadpools_select.json,threadpools select.json,561,fb6459299aa01728fdc9acd907b67c2c8adbebce58d3af69735cba721b5de73a
+model/experiments/round3/runs/main/verification.json,verification.json,1671,b7004531c3b38d42403a15c0f30b8f4b9257f79b2289370b0f2e9121b2648740
+model/MODEL_METHODOLOGY_SUMMARY_EN.md,MODEL METHODOLOGY SUMMARY EN.md,3263,ed16b7bb78dcb2d570f9e86c956cd882b5fcd28d50d5efb279d03b591d07b9ba
+model/outputs/eda/decade_counts.csv,decade counts.csv,355,2553d25bc3d834ab6dc3229fab12811375cdd9f3c34d63194f55b29efc5638d5
+model/outputs/eda/provisional_period_counts.csv,provisional period counts.csv,238,8772e488e7752b16287b9cd0252e1026da9eaa862b7d0f30a33f685df313c2a2
+model/outputs/eda/quality_summary.json,quality summary.json,7816,2af2d056d9ac75f8af455997d5b64b17093151ec52d5a94501eaa676ea6a26bc
+model/outputs/models/split_assignments.csv,split assignments.csv,1660336,c8b7017cee07f37b7f1026cf90920aa505741decd06708bd633ee73582cec474
+README.md,README.md,5354,63881a331f9cb032bdd52e7b7bee610b6f6fcdd47b7a7c26aa97057fd28b59ec
+requirements.txt,requirements.txt,215,b58ce6e5839a58868e0d5a171bdb2e3ea95a543ddfe6812caeb6db31e78fc1cb
+run_project.py,Top-level command line interface. All paths are relative to this distribution.,1551,b2b870d879945efa56e45acef46087a4eba539fdb536c6f81dde21e93b686858
+validation/fresh_run_verification.json,Verification from a separate full training replay; predictions matched original for all four models,1671,483e666d37369e4bc5d231168bce6e68169d5b78b5509599f9a1e494403c7b8e
+verify_submission.py,"Read-only integrity and score checks for the packaged project, without refitting.",2172,e0c63d9822e04cec7b90375840eda32fbbbbb31fbad0c3a2e1c195bdf160bd3f
+visualization/build_eda_and_model_figures.py,Rebuild Member A's figures from frozen EDA data and Round 3 CSVs.,47423,2e048e6ebf85d579067f295136a44a1e2d714ab27f84a26876a8b982d37c8d9f
+visualization/build_report_figures.py,build report figures.py,15753,f6322763070839c44507eb3a5690ffaa873a73380a626f381c9908ce4a3f5cab
+visualization/inputs/eda/decade_counts.csv,Input to reproducible figures: decade counts.csv,355,2553d25bc3d834ab6dc3229fab12811375cdd9f3c34d63194f55b29efc5638d5
+visualization/inputs/eda/menu_length_by_period.csv,Input to reproducible figures: menu length by period.csv,270,d59bc43763c1a7d06e09f9c3516d57298ddd40869f8cf25888b03504b95c360e
+visualization/inputs/eda/provisional_period_counts.csv,Input to reproducible figures: provisional period counts.csv,238,8772e488e7752b16287b9cd0252e1026da9eaa862b7d0f30a33f685df313c2a2
+visualization/inputs/eda/quality_summary.json,Input to reproducible figures: quality summary.json,7816,2af2d056d9ac75f8af455997d5b64b17093151ec52d5a94501eaa676ea6a26bc
+visualization/inputs/eda/year_counts.csv,Input to reproducible figures: year counts.csv,2168,2d94def8f7fa4fb9fbedb0a05762b3834877114f4385cc52e3161d84b6cebb3b
+visualization/inputs/round3/cases/C01_menu_21039_model_text.txt,Representative case evidence: C01 menu 21039 model text.txt,414,665c2e395df09d4241b3787c044d87bfea3d7b54ef19f9e430f0475f410690f3
+visualization/inputs/round3/cases/C01_menu_21039_original_names.txt,Representative case evidence: C01 menu 21039 original names.txt,433,40ce199ede971d874dfca0c7ecc10b1bce53abbc6ff4867413fed232366f5f4c
+visualization/inputs/round3/cases/C02_menu_26544_model_text.txt,Representative case evidence: C02 menu 26544 model text.txt,282,c31163c09cab8b43d7d1adcbc50ee854d392910a4fc7b4b20e427016697d8df0
+visualization/inputs/round3/cases/C02_menu_26544_original_names.txt,Representative case evidence: C02 menu 26544 original names.txt,283,35758bde49b7c532a5ed6e5f20f36542d9644b943ae1906642d6502934263542
+visualization/inputs/round3/cases/C03_menu_12492_model_text.txt,Representative case evidence: C03 menu 12492 model text.txt,195,0993550b9138af9e2396b474c942e534ec71bce7580885f0f870eb1b087c1e08
+visualization/inputs/round3/cases/C03_menu_12492_original_names.txt,Representative case evidence: C03 menu 12492 original names.txt,196,c3e0ecd89b21f7e2c1f46a613f8bf6ed70ed7f5b0636dda9fc83284fe0687c4e
+visualization/inputs/round3/cases/C04_menu_12555_model_text.txt,Representative case evidence: C04 menu 12555 model text.txt,390,3ddbfd624bb04a705eea84aac84f4c9c356ca65095f9c5e9ddc578e757494404
+visualization/inputs/round3/cases/C04_menu_12555_original_names.txt,Representative case evidence: C04 menu 12555 original names.txt,392,18eb7f5b50b9a6c645564770e432a706c61b91672433a95ba2a53a1961ad0b8a
+visualization/inputs/round3/cases/C05_menu_14343_model_text.txt,Representative case evidence: C05 menu 14343 model text.txt,352,d18d4045367ac0d8f7076ee2cd586fa555f4791af68637df48d32e8e135eb3b1
+visualization/inputs/round3/cases/C05_menu_14343_original_names.txt,Representative case evidence: C05 menu 14343 original names.txt,354,0994faedfa910003239f69963ebe94f51782bdfa306ca5b11f275e8829b320a7
+visualization/inputs/round3/cases/C06_menu_30750_model_text.txt,Representative case evidence: C06 menu 30750 model text.txt,274,e8608b8d1bb40345035042df3b6f3ce2dd920f82308d82b99d806153f99598ee
+visualization/inputs/round3/cases/C06_menu_30750_original_names.txt,Representative case evidence: C06 menu 30750 original names.txt,309,50e68eb9bfb07b1b3ccb26e239c409924bb9df9a5b5c86c8a93c06e9cfcfd844
+visualization/inputs/round3/cases/case_predictions_long.csv,Representative case evidence: case predictions long.csv,13258,0e50b68f81ca9454c97be9e508a8a9a3844b2209105808f68badd5de4565f8b0
+visualization/inputs/round3/cases/model_information.json,Representative case evidence: model information.json,1540,26eeb0c8293f992a386b342b945e9aec270d336d80aec47364591e36f466ccd5
+visualization/inputs/round3/cases/original_menu_item_trace.csv,Representative case evidence: original menu item trace.csv,4387,e76a28d6bef5ce11c129924c1f80620c82e1ef23d9b9cf6987682e04d2f305f0
+visualization/inputs/round3/cases/scan_source_status.csv,Representative case evidence: scan source status.csv,12161,20e18de129100bdb5d4ea672ac6e3553ccb67006528529d0b3131f5270b622fe
+visualization/inputs/round3/cases/selected_cases.csv,Representative case evidence: selected cases.csv,6885,912762d28b75ea0cc24050d6dfe9ad3aed4dcc2663de54cf8ea452c513628f7f
+visualization/inputs/round3/cases/selected_cases.json,Representative case evidence: selected cases.json,10391,9b9d773f8fe7caf7f4119e3177309eaba4758f050b05e0dbc3613ec62878c742
+visualization/inputs/round3/REPRESENTATIVE_CASES_ZH.md,Input to reproducible figures: REPRESENTATIVE CASES ZH.md,9853,2a8e42b02f22e2070bd167b5d81407c1ad63382e0b4f9d3b0f6d24e59dfa5ffa
+visualization/inputs/round3/VISUALIZATION_GUIDE_EN.md,Input to reproducible figures: VISUALIZATION GUIDE EN.md,4645,05782dfc34cd0186583dfe91f9c37afc12f1fa57b7af3e48f34fb686d1364bc9

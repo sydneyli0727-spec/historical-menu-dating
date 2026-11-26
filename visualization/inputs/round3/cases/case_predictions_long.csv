@@ -1,0 +1,393 @@
+case_id,menu_id,true_year,true_period,model_id,model_name,predicted_period,model_file,C,is_validation_preselection,dish_text,prediction_source,model_sha256
+C01,21039,1898,pre1900,B0,Majority Classifier,1900s,experiments/round3/runs/main/models/B0.joblib,,False,"aiguiellettes de bass a la joinville
+bisque de crevettes
+bonbons
+cafe
+celeri
+choux de bruxelles
+consomme britannia
+croutes aux ananas
+devises
+filet de boeuf sauce madere
+fruits
+glaces fantaisies
+haricots verts
+huitres
+olives
+petits fours
+petits pois francais
+pigeonneaux
+pommes de terre moelleuse
+poulets sautes a la genin
+radis
+ris de veau aux fines herbes
+salade de celeri
+sorbet au kirsch",experiments/round3/runs/main/evaluation/B0_predictions.csv,745ab5faad33e693e8ba33379ea24a417de88917c7d02f59d71a03fb08e0c2a7
+C01,21039,1898,pre1900,M1,Word TF-IDF + Linear SVM,pre1900,experiments/round3/runs/main/models/M1.joblib,0.3,False,"aiguiellettes de bass a la joinville
+bisque de crevettes
+bonbons
+cafe
+celeri
+choux de bruxelles
+consomme britannia
+croutes aux ananas
+devises
+filet de boeuf sauce madere
+fruits
+glaces fantaisies
+haricots verts
+huitres
+olives
+petits fours
+petits pois francais
+pigeonneaux
+pommes de terre moelleuse
+poulets sautes a la genin
+radis
+ris de veau aux fines herbes
+salade de celeri
+sorbet au kirsch",experiments/round3/runs/main/evaluation/M1_predictions.csv,d8bf7878f3e6c079c48af30e43bb0ac6014ba4587821ca56e202bb7bf85eece2
+C01,21039,1898,pre1900,M2,Word TF-IDF + Logistic Regression,pre1900,experiments/round3/runs/main/models/M2.joblib,3.0,True,"aiguiellettes de bass a la joinville
+bisque de crevettes
+bonbons
+cafe
+celeri
+choux de bruxelles
+consomme britannia
+croutes aux ananas
+devises
+filet de boeuf sauce madere
+fruits
+glaces fantaisies
+haricots verts
+huitres
+olives
+petits fours
+petits pois francais
+pigeonneaux
+pommes de terre moelleuse
+poulets sautes a la genin
+radis
+ris de veau aux fines herbes
+salade de celeri
+sorbet au kirsch",experiments/round3/runs/main/evaluation/M2_predictions.csv,ade3f2fabb8459d280bc91a327574bf7ee8c3a0a72527b91975e55776418c1be
+C01,21039,1898,pre1900,M3,Character TF-IDF + Linear SVM,pre1900,experiments/round3/runs/main/models/M3.joblib,1.0,False,"aiguiellettes de bass a la joinville
+bisque de crevettes
+bonbons
+cafe
+celeri
+choux de bruxelles
+consomme britannia
+croutes aux ananas
+devises
+filet de boeuf sauce madere
+fruits
+glaces fantaisies
+haricots verts
+huitres
+olives
+petits fours
+petits pois francais
+pigeonneaux
+pommes de terre moelleuse
+poulets sautes a la genin
+radis
+ris de veau aux fines herbes
+salade de celeri
+sorbet au kirsch",experiments/round3/runs/main/evaluation/M3_predictions.csv,a32f81fa218fbdea6b4a0de6daaf4bbb9a74439883eeb4bb41fefcd6845846f6
+C02,26544,1980,1960plus,B0,Majority Classifier,1900s,experiments/round3/runs/main/models/B0.joblib,,False,"artischoken
+eirschwammerl
+grune bohnen
+kaffee
+klare suppe mit markknoderl
+kleines geback
+neue crevelten mit marinierten apfeln
+paradeisermousse mit basilikum
+reibedatschies
+rollchen vom milchkalbstuck
+sorbet von der passionsfrucht
+st petersfisch
+waldhimbeeren und sorbet",experiments/round3/runs/main/evaluation/B0_predictions.csv,745ab5faad33e693e8ba33379ea24a417de88917c7d02f59d71a03fb08e0c2a7
+C02,26544,1980,1960plus,M1,Word TF-IDF + Linear SVM,1960plus,experiments/round3/runs/main/models/M1.joblib,0.3,False,"artischoken
+eirschwammerl
+grune bohnen
+kaffee
+klare suppe mit markknoderl
+kleines geback
+neue crevelten mit marinierten apfeln
+paradeisermousse mit basilikum
+reibedatschies
+rollchen vom milchkalbstuck
+sorbet von der passionsfrucht
+st petersfisch
+waldhimbeeren und sorbet",experiments/round3/runs/main/evaluation/M1_predictions.csv,d8bf7878f3e6c079c48af30e43bb0ac6014ba4587821ca56e202bb7bf85eece2
+C02,26544,1980,1960plus,M2,Word TF-IDF + Logistic Regression,1960plus,experiments/round3/runs/main/models/M2.joblib,3.0,True,"artischoken
+eirschwammerl
+grune bohnen
+kaffee
+klare suppe mit markknoderl
+kleines geback
+neue crevelten mit marinierten apfeln
+paradeisermousse mit basilikum
+reibedatschies
+rollchen vom milchkalbstuck
+sorbet von der passionsfrucht
+st petersfisch
+waldhimbeeren und sorbet",experiments/round3/runs/main/evaluation/M2_predictions.csv,ade3f2fabb8459d280bc91a327574bf7ee8c3a0a72527b91975e55776418c1be
+C02,26544,1980,1960plus,M3,Character TF-IDF + Linear SVM,1960plus,experiments/round3/runs/main/models/M3.joblib,1.0,False,"artischoken
+eirschwammerl
+grune bohnen
+kaffee
+klare suppe mit markknoderl
+kleines geback
+neue crevelten mit marinierten apfeln
+paradeisermousse mit basilikum
+reibedatschies
+rollchen vom milchkalbstuck
+sorbet von der passionsfrucht
+st petersfisch
+waldhimbeeren und sorbet",experiments/round3/runs/main/evaluation/M3_predictions.csv,a32f81fa218fbdea6b4a0de6daaf4bbb9a74439883eeb4bb41fefcd6845846f6
+C03,12492,1900,1900s,B0,Majority Classifier,1900s,experiments/round3/runs/main/models/B0.joblib,,False,"almonds
+blue point oysters
+bonbons
+cafe noir
+consomme en tasse
+coquilles of crab meat
+fancy glace
+filet of beef
+french peas
+fromage
+olives
+roast quail
+salad flanders
+toasted crackers",experiments/round3/runs/main/evaluation/B0_predictions.csv,745ab5faad33e693e8ba33379ea24a417de88917c7d02f59d71a03fb08e0c2a7
+C03,12492,1900,1900s,M1,Word TF-IDF + Linear SVM,pre1900,experiments/round3/runs/main/models/M1.joblib,0.3,False,"almonds
+blue point oysters
+bonbons
+cafe noir
+consomme en tasse
+coquilles of crab meat
+fancy glace
+filet of beef
+french peas
+fromage
+olives
+roast quail
+salad flanders
+toasted crackers",experiments/round3/runs/main/evaluation/M1_predictions.csv,d8bf7878f3e6c079c48af30e43bb0ac6014ba4587821ca56e202bb7bf85eece2
+C03,12492,1900,1900s,M2,Word TF-IDF + Logistic Regression,pre1900,experiments/round3/runs/main/models/M2.joblib,3.0,True,"almonds
+blue point oysters
+bonbons
+cafe noir
+consomme en tasse
+coquilles of crab meat
+fancy glace
+filet of beef
+french peas
+fromage
+olives
+roast quail
+salad flanders
+toasted crackers",experiments/round3/runs/main/evaluation/M2_predictions.csv,ade3f2fabb8459d280bc91a327574bf7ee8c3a0a72527b91975e55776418c1be
+C03,12492,1900,1900s,M3,Character TF-IDF + Linear SVM,pre1900,experiments/round3/runs/main/models/M3.joblib,1.0,False,"almonds
+blue point oysters
+bonbons
+cafe noir
+consomme en tasse
+coquilles of crab meat
+fancy glace
+filet of beef
+french peas
+fromage
+olives
+roast quail
+salad flanders
+toasted crackers",experiments/round3/runs/main/evaluation/M3_predictions.csv,a32f81fa218fbdea6b4a0de6daaf4bbb9a74439883eeb4bb41fefcd6845846f6
+C04,12555,1900,1900s,B0,Majority Classifier,1900s,experiments/round3/runs/main/models/B0.joblib,,False,"biscuits fortoni
+bouchees a la cardinal
+coffee
+crackers and cheese
+elixir de volaille a la cavour
+filet de boeuf pique renaissance
+fruit
+gherkins
+green corn
+little necks
+medaillon of bluefish a la laguipierre
+new lima beans
+olives
+petits fours
+philadelphia spring chicken roti a la casserole
+potatoes croquettes
+salade romaine
+sapho punch
+sliced cucumbers
+sliced tomatoes",experiments/round3/runs/main/evaluation/B0_predictions.csv,745ab5faad33e693e8ba33379ea24a417de88917c7d02f59d71a03fb08e0c2a7
+C04,12555,1900,1900s,M1,Word TF-IDF + Linear SVM,pre1900,experiments/round3/runs/main/models/M1.joblib,0.3,False,"biscuits fortoni
+bouchees a la cardinal
+coffee
+crackers and cheese
+elixir de volaille a la cavour
+filet de boeuf pique renaissance
+fruit
+gherkins
+green corn
+little necks
+medaillon of bluefish a la laguipierre
+new lima beans
+olives
+petits fours
+philadelphia spring chicken roti a la casserole
+potatoes croquettes
+salade romaine
+sapho punch
+sliced cucumbers
+sliced tomatoes",experiments/round3/runs/main/evaluation/M1_predictions.csv,d8bf7878f3e6c079c48af30e43bb0ac6014ba4587821ca56e202bb7bf85eece2
+C04,12555,1900,1900s,M2,Word TF-IDF + Logistic Regression,pre1900,experiments/round3/runs/main/models/M2.joblib,3.0,True,"biscuits fortoni
+bouchees a la cardinal
+coffee
+crackers and cheese
+elixir de volaille a la cavour
+filet de boeuf pique renaissance
+fruit
+gherkins
+green corn
+little necks
+medaillon of bluefish a la laguipierre
+new lima beans
+olives
+petits fours
+philadelphia spring chicken roti a la casserole
+potatoes croquettes
+salade romaine
+sapho punch
+sliced cucumbers
+sliced tomatoes",experiments/round3/runs/main/evaluation/M2_predictions.csv,ade3f2fabb8459d280bc91a327574bf7ee8c3a0a72527b91975e55776418c1be
+C04,12555,1900,1900s,M3,Character TF-IDF + Linear SVM,1900s,experiments/round3/runs/main/models/M3.joblib,1.0,False,"biscuits fortoni
+bouchees a la cardinal
+coffee
+crackers and cheese
+elixir de volaille a la cavour
+filet de boeuf pique renaissance
+fruit
+gherkins
+green corn
+little necks
+medaillon of bluefish a la laguipierre
+new lima beans
+olives
+petits fours
+philadelphia spring chicken roti a la casserole
+potatoes croquettes
+salade romaine
+sapho punch
+sliced cucumbers
+sliced tomatoes",experiments/round3/runs/main/evaluation/M3_predictions.csv,a32f81fa218fbdea6b4a0de6daaf4bbb9a74439883eeb4bb41fefcd6845846f6
+C05,14343,1901,1900s,B0,Majority Classifier,1900s,experiments/round3/runs/main/models/B0.joblib,,False,"amandes salee
+apollinaris
+asperges en branches viniagrette
+cafe noir
+celeri
+cigarettes
+concombre pommes parisienne
+consomme printaniere
+cotlettes d agneau de printeps
+fromage d oka
+gateaux assortis
+olives
+petit bombes mitralieuse
+petit clovises
+pluvier roti sur canape
+punch surprise
+segars
+tomate farcie
+truite au blue sauce cardinal",experiments/round3/runs/main/evaluation/B0_predictions.csv,745ab5faad33e693e8ba33379ea24a417de88917c7d02f59d71a03fb08e0c2a7
+C05,14343,1901,1900s,M1,Word TF-IDF + Linear SVM,1900s,experiments/round3/runs/main/models/M1.joblib,0.3,False,"amandes salee
+apollinaris
+asperges en branches viniagrette
+cafe noir
+celeri
+cigarettes
+concombre pommes parisienne
+consomme printaniere
+cotlettes d agneau de printeps
+fromage d oka
+gateaux assortis
+olives
+petit bombes mitralieuse
+petit clovises
+pluvier roti sur canape
+punch surprise
+segars
+tomate farcie
+truite au blue sauce cardinal",experiments/round3/runs/main/evaluation/M1_predictions.csv,d8bf7878f3e6c079c48af30e43bb0ac6014ba4587821ca56e202bb7bf85eece2
+C05,14343,1901,1900s,M2,Word TF-IDF + Logistic Regression,1900s,experiments/round3/runs/main/models/M2.joblib,3.0,True,"amandes salee
+apollinaris
+asperges en branches viniagrette
+cafe noir
+celeri
+cigarettes
+concombre pommes parisienne
+consomme printaniere
+cotlettes d agneau de printeps
+fromage d oka
+gateaux assortis
+olives
+petit bombes mitralieuse
+petit clovises
+pluvier roti sur canape
+punch surprise
+segars
+tomate farcie
+truite au blue sauce cardinal",experiments/round3/runs/main/evaluation/M2_predictions.csv,ade3f2fabb8459d280bc91a327574bf7ee8c3a0a72527b91975e55776418c1be
+C05,14343,1901,1900s,M3,Character TF-IDF + Linear SVM,pre1900,experiments/round3/runs/main/models/M3.joblib,1.0,False,"amandes salee
+apollinaris
+asperges en branches viniagrette
+cafe noir
+celeri
+cigarettes
+concombre pommes parisienne
+consomme printaniere
+cotlettes d agneau de printeps
+fromage d oka
+gateaux assortis
+olives
+petit bombes mitralieuse
+petit clovises
+pluvier roti sur canape
+punch surprise
+segars
+tomate farcie
+truite au blue sauce cardinal",experiments/round3/runs/main/evaluation/M3_predictions.csv,a32f81fa218fbdea6b4a0de6daaf4bbb9a74439883eeb4bb41fefcd6845846f6
+C06,30750,1935,1920_1939,B0,Majority Classifier,1900s,experiments/round3/runs/main/models/B0.joblib,,False,"kαφφεσ aργυροκαστρου
+μαγειριτσα κονιτσησ
+οινοσ αργυροχασρου
+ορεχτιχα πρεθεξησ
+πιττεσ πωγωνιου
+σαλατα δρυινουποεεωσ
+τυροσ δωδωνησ
+ψητο μετσοθου",experiments/round3/runs/main/evaluation/B0_predictions.csv,745ab5faad33e693e8ba33379ea24a417de88917c7d02f59d71a03fb08e0c2a7
+C06,30750,1935,1920_1939,M1,Word TF-IDF + Linear SVM,1960plus,experiments/round3/runs/main/models/M1.joblib,0.3,False,"kαφφεσ aργυροκαστρου
+μαγειριτσα κονιτσησ
+οινοσ αργυροχασρου
+ορεχτιχα πρεθεξησ
+πιττεσ πωγωνιου
+σαλατα δρυινουποεεωσ
+τυροσ δωδωνησ
+ψητο μετσοθου",experiments/round3/runs/main/evaluation/M1_predictions.csv,d8bf7878f3e6c079c48af30e43bb0ac6014ba4587821ca56e202bb7bf85eece2
+C06,30750,1935,1920_1939,M2,Word TF-IDF + Logistic Regression,1960plus,experiments/round3/runs/main/models/M2.joblib,3.0,True,"kαφφεσ aργυροκαστρου
+μαγειριτσα κονιτσησ
+οινοσ αργυροχασρου
+ορεχτιχα πρεθεξησ
+πιττεσ πωγωνιου
+σαλατα δρυινουποεεωσ
+τυροσ δωδωνησ
+ψητο μετσοθου",experiments/round3/runs/main/evaluation/M2_predictions.csv,ade3f2fabb8459d280bc91a327574bf7ee8c3a0a72527b91975e55776418c1be
+C06,30750,1935,1920_1939,M3,Character TF-IDF + Linear SVM,1960plus,experiments/round3/runs/main/models/M3.joblib,1.0,False,"kαφφεσ aργυροκαστρου
+μαγειριτσα κονιτσησ
+οινοσ αργυροχασρου
+ορεχτιχα πρεθεξησ
+πιττεσ πωγωνιου
+σαλατα δρυινουποεεωσ
+τυροσ δωδωνησ
+ψητο μετσοθου",experiments/round3/runs/main/evaluation/M3_predictions.csv,a32f81fa218fbdea6b4a0de6daaf4bbb9a74439883eeb4bb41fefcd6845846f6

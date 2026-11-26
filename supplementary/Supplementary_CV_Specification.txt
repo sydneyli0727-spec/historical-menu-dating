@@ -1,0 +1,16 @@
+SUPPLEMENTARY ROBUSTNESS EVALUATION
+
+Evaluation population: the 13,551 development menus (original training plus validation). The 3,389-menu legacy test is excluded from fitting, tuning, and scoring in this experiment.
+Design: five repeats of five outer grouped folds; three inner grouped folds. Identical outer splits across M1, M2, M3; duplicate groups remain intact; C tuned by inner-fold Macro-F1; TF-IDF refitted within each training fold.
+
+Mean outer-fold results (%)
+Model    Macro-F1    Accuracy    Balanced accuracy
+M1       77.4473     80.40       78.00
+M2       77.4507     79.65       78.96
+M3       77.3128     80.27       77.70
+
+Inference: approximate dependence-corrected paired Macro-F1 comparisons with Holm multiple-comparison adjustment. The team summary reports all Holm-adjusted p-values as 1.0 and simultaneous pairwise intervals crossing zero.
+Selection: retain M2 under the original validation rule.
+Next evaluation: fresh menus from held-out institutions or collections.
+
+Provenance: numerical summary and experimental design supplied by the team in 四人PPT更新分工与英文补充.md. The archived original implementation package and the supplementary-CV summary are provided as separate resources.

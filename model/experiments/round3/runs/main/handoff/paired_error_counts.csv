@@ -1,0 +1,4 @@
+model_a,model_b,both_correct,only_a_correct,only_b_correct,both_wrong,prediction_disagreements
+M1,M2,2655,85,56,593,158
+M1,M3,2636,104,94,555,253
+M2,M3,2590,121,140,538,318

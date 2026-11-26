@@ -1,0 +1,312 @@
+{
+  "tables": {
+    "Menu": {
+      "rows": 17547,
+      "columns": [
+        "id",
+        "name",
+        "sponsor",
+        "event",
+        "venue",
+        "place",
+        "physical_description",
+        "occasion",
+        "notes",
+        "call_number",
+        "keywords",
+        "language",
+        "date",
+        "location",
+        "location_type",
+        "currency",
+        "currency_symbol",
+        "status",
+        "page_count",
+        "dish_count"
+      ],
+      "dtypes": {
+        "id": "int64",
+        "name": "str",
+        "sponsor": "str",
+        "event": "str",
+        "venue": "str",
+        "place": "str",
+        "physical_description": "str",
+        "occasion": "str",
+        "notes": "str",
+        "call_number": "str",
+        "keywords": "str",
+        "language": "str",
+        "date": "str",
+        "location": "str",
+        "location_type": "str",
+        "currency": "str",
+        "currency_symbol": "str",
+        "status": "str",
+        "page_count": "int64",
+        "dish_count": "int64"
+      },
+      "missing_or_blank": {
+        "id": 0,
+        "name": 14348,
+        "sponsor": 1561,
+        "event": 9393,
+        "venue": 9416,
+        "place": 9424,
+        "physical_description": 2777,
+        "occasion": 13744,
+        "notes": 6933,
+        "call_number": 1562,
+        "keywords": 17547,
+        "language": 17547,
+        "date": 586,
+        "location": 0,
+        "location_type": 17547,
+        "currency": 11091,
+        "currency_symbol": 11091,
+        "status": 0,
+        "page_count": 0,
+        "dish_count": 0
+      },
+      "duplicate_rows": 0,
+      "duplicate_ids": 0
+    },
+    "MenuPage": {
+      "rows": 66937,
+      "columns": [
+        "id",
+        "menu_id",
+        "page_number",
+        "image_id",
+        "full_height",
+        "full_width",
+        "uuid"
+      ],
+      "dtypes": {
+        "id": "int64",
+        "menu_id": "int64",
+        "page_number": "str",
+        "image_id": "str",
+        "full_height": "str",
+        "full_width": "str",
+        "uuid": "str"
+      },
+      "missing_or_blank": {
+        "id": 0,
+        "menu_id": 0,
+        "page_number": 1202,
+        "image_id": 0,
+        "full_height": 329,
+        "full_width": 329,
+        "uuid": 0
+      },
+      "duplicate_rows": 0,
+      "duplicate_ids": 0
+    },
+    "MenuItem": {
+      "rows": 1334792,
+      "columns": [
+        "id",
+        "menu_page_id",
+        "price",
+        "high_price",
+        "dish_id",
+        "created_at",
+        "updated_at",
+        "xpos",
+        "ypos"
+      ],
+      "dtypes": {
+        "id": "int64",
+        "menu_page_id": "int64",
+        "price": "str",
+        "high_price": "str",
+        "dish_id": "str",
+        "created_at": "str",
+        "updated_at": "str",
+        "xpos": "float64",
+        "ypos": "float64"
+      },
+      "missing_or_blank": {
+        "id": 0,
+        "menu_page_id": 0,
+        "price": 446248,
+        "high_price": 1242812,
+        "dish_id": 241,
+        "created_at": 0,
+        "updated_at": 0,
+        "xpos": 0,
+        "ypos": 0
+      },
+      "duplicate_rows": 0,
+      "duplicate_ids": 0
+    },
+    "Dish": {
+      "rows": 428146,
+      "columns": [
+        "id",
+        "name",
+        "description",
+        "menus_appeared",
+        "times_appeared",
+        "first_appeared",
+        "last_appeared",
+        "lowest_price",
+        "highest_price"
+      ],
+      "dtypes": {
+        "id": "int64",
+        "name": "str",
+        "description": "str",
+        "menus_appeared": "int64",
+        "times_appeared": "int64",
+        "first_appeared": "int64",
+        "last_appeared": "int64",
+        "lowest_price": "str",
+        "highest_price": "str"
+      },
+      "missing_or_blank": {
+        "id": 0,
+        "name": 0,
+        "description": 428146,
+        "menus_appeared": 0,
+        "times_appeared": 0,
+        "first_appeared": 0,
+        "last_appeared": 0,
+        "lowest_price": 29101,
+        "highest_price": 29101
+      },
+      "duplicate_rows": 0,
+      "duplicate_ids": 0
+    }
+  },
+  "foreign_keys": {
+    "page_missing_menu": 5799,
+    "item_missing_page": 0,
+    "item_missing_or_invalid_dish": 244,
+    "item_blank_dish_id": 241
+  },
+  "item_exclusions_first_reason": {
+    "repeated_normalized_dish_in_same_menu": 61052,
+    "missing_parent_menu": 5373,
+    "blank_dish_id": 241,
+    "empty_name_after_normalization": 225,
+    "missing_dish_record": 3
+  },
+  "menu_count": 17547,
+  "valid_date_menus": 16956,
+  "menus_with_any_raw_items": 17513,
+  "menus_with_usable_text": 17513,
+  "eligible_menus": 16940,
+  "menu_exclusion_combinations": {
+    "missing_date": 568,
+    "missing_date;no_usable_dish_text": 18,
+    "no_usable_dish_text": 16,
+    "year_outside_1800_to_snapshot_2021": 5
+  },
+  "eligible_year_min": 1851,
+  "eligible_year_max": 2015,
+  "eligible_status": {
+    "complete": 16481,
+    "under review": 459
+  },
+  "eligible_before_1900": 1808,
+  "eligible_1900_1919": 10554,
+  "eligible_since_1990": 119,
+  "unique_dishes_per_menu_quantiles": {
+    "0.0": 1.0,
+    "0.25": 20.0,
+    "0.5": 34.0,
+    "0.75": 88.0,
+    "0.9": 183.0,
+    "0.99": 412.0,
+    "1.0": 905.0
+  },
+  "eligible_less_than_5_dishes": 29,
+  "eligible_january_first": 1107,
+  "digit_bearing_dish_names": 35853,
+  "duplicated_casefold_dish_names": 28716,
+  "duplicated_normalized_dish_names": 80007,
+  "duplicated_page_image_ids": 3693,
+  "duplicated_page_uuids": 3896,
+  "source_dish_count_mismatches": 5827,
+  "item_numeric_profile": {
+    "price": {
+      "missing": 446248,
+      "negative": 0,
+      "maximum": 180000.0,
+      "minimum": 0.0
+    },
+    "high_price": {
+      "missing": 1242812,
+      "negative": 0,
+      "maximum": 7800.0,
+      "minimum": 0.0
+    },
+    "xpos": {
+      "missing": 0,
+      "negative": 0,
+      "maximum": 0.985333,
+      "minimum": 0.0,
+      "outside_0_1": 0
+    },
+    "ypos": {
+      "missing": 0,
+      "negative": 0,
+      "maximum": 0.99823,
+      "minimum": 0.0,
+      "outside_0_1": 0
+    }
+  },
+  "duplicate_groups": {
+    "lsh_candidate_pairs": 4942,
+    "verified_near_duplicate_pairs": 271,
+    "rules": {
+      "min_names_near_duplicate": 5,
+      "jaccard": 0.85,
+      "minhash": 96,
+      "bands": 16,
+      "seed": 2026,
+      "dates_used": false
+    },
+    "edge_rule_counts": {
+      "shared_image_id": 2587,
+      "shared_uuid": 2586,
+      "dish_set_jaccard_ge_0.85": 271,
+      "exact_normalized_dish_set": 131
+    },
+    "eligible_menus": 16940,
+    "independent_groups": 15836,
+    "largest_group_menus": 5,
+    "groups_with_multiple_years": 9,
+    "groups_with_multiple_periods": 1,
+    "menus_in_multiple_period_groups": 2
+  },
+  "top_locations": {
+    "Waldorf Astoria": 703,
+    "Norddeutscher Lloyd Bremen": 686,
+    "Hamburg Amerika Linie": 339,
+    "Hotel Astor": 325,
+    "Nippon Yusen Kaisha": 266,
+    "Red Star Line": 194,
+    "Toyo Kisen Kaisha": 155,
+    "Oceanic Steamship Company": 148,
+    "Tampa Bay Hotel": 134,
+    "The Commodore Hotel": 114,
+    "[Restaurant name and/or location not given]": 113,
+    "Cunard Line": 110,
+    "Pacific Mail Steamship Company": 108,
+    "The Ambassador": 101,
+    "The Biltmore": 101,
+    "Healy's Forty-second Street restaurant": 92,
+    "Pennsylvania Railroad": 87,
+    "Waldorf-Astoria": 83,
+    "Wm. F. Healy's 42nd St. Grill": 82,
+    "The Waldorf Astoria": 80
+  },
+  "dish_first_last_issues": {
+    "first_after_last": 6,
+    "first_outside_1800_2021": 60252,
+    "last_outside_1800_2021": 60249
+  }
+}

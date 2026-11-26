@@ -1,0 +1,188 @@
+[
+  {
+    "case_id": "C01",
+    "menu_id": 21039,
+    "case_type": "早期菜单正确预测",
+    "true_date": "1898-12-21",
+    "true_year": 1898,
+    "true_period": "pre1900",
+    "split": "test",
+    "location": "Delmonico's",
+    "status": "complete",
+    "duplicate_group": "g21039",
+    "n_unique_dishes": 24,
+    "dish_text": "aiguiellettes de bass a la joinville\nbisque de crevettes\nbonbons\ncafe\nceleri\nchoux de bruxelles\nconsomme britannia\ncroutes aux ananas\ndevises\nfilet de boeuf sauce madere\nfruits\nglaces fantaisies\nharicots verts\nhuitres\nolives\npetits fours\npetits pois francais\npigeonneaux\npommes de terre moelleuse\npoulets sautes a la genin\nradis\nris de veau aux fines herbes\nsalade de celeri\nsorbet au kirsch",
+    "original_dish_names": "Aiguiellettes de bass à la Joinville\nBisque de crevettes\nBonbons\nChoux de Bruxelles\nConsommé Britannia\nCroûtes aux Ananas\nCéleri     \nDevises\nFilet de boeuf, sauce madère\nFruits\nGlaces fantaisies\nHARICOTS VERTS\nHuîtres\nOlives\nPetits Pois Français\nPetits fours\nPigeonneaux\nPommes de terre moëlleuse\nPoulets sautés à la Génin\nRadis\nRis de veau aux fines herbes\nSalade de céleri\nSorbet au Kirsch\ncafé",
+    "text_sha256": "12f0dfbdb41fbe7905145ca430cfb0b903c2f6f26a3276a6cb7dfd94ec999b02",
+    "predictions": {
+      "B0": "1900s",
+      "M1": "pre1900",
+      "M2": "pre1900",
+      "M3": "pre1900"
+    },
+    "selection_reason": "三种学习系统均正确；展示原始法语菜名内容。",
+    "interpretation_limit": "不能据单个正确案例认定模型学到了普遍历史规律。",
+    "input_source": "data/processed/menus_model.csv.gz",
+    "prediction_source": "experiments/round3/runs/main/evaluation/{model_id}_predictions.csv",
+    "feature_nonzero_counts": {
+      "M1": 47,
+      "M2": 47,
+      "M3": 673
+    }
+  },
+  {
+    "case_id": "C02",
+    "menu_id": 26544,
+    "case_type": "后期菜单正确预测",
+    "true_date": "1980-08-09",
+    "true_year": 1980,
+    "true_period": "1960plus",
+    "split": "test",
+    "location": "Plomberg",
+    "status": "complete",
+    "duplicate_group": "g26544",
+    "n_unique_dishes": 13,
+    "dish_text": "artischoken\neirschwammerl\ngrune bohnen\nkaffee\nklare suppe mit markknoderl\nkleines geback\nneue crevelten mit marinierten apfeln\nparadeisermousse mit basilikum\nreibedatschies\nrollchen vom milchkalbstuck\nsorbet von der passionsfrucht\nst petersfisch\nwaldhimbeeren und sorbet",
+    "original_dish_names": "Artischoken\nEirschwammerl\nGrune Bohnen\nKaffee\nKlare Suppe mit Markknoderl\nKleines Geback\nNeue Crevelten mit marinierten Apfeln\nParadeisermousse mit Basilikum\nReibedatschies\nRollchen vom Milchkalbstuck\nSorbet von der Passionsfrucht\nSt. Petersfisch\nWaldhimbeeren und Sorbet",
+    "text_sha256": "3bd26b74b649b8a64e56a685bdd90b29efb3e3f33e5c014bb2a1715a45ab5a25",
+    "predictions": {
+      "B0": "1900s",
+      "M1": "1960plus",
+      "M2": "1960plus",
+      "M3": "1960plus"
+    },
+    "selection_reason": "三种学习系统均正确；与早期案例跨语言、跨时期对照。",
+    "interpretation_limit": "1960plus 是宽类，正确不等于预测出了 1980 这个年份。",
+    "input_source": "data/processed/menus_model.csv.gz",
+    "prediction_source": "experiments/round3/runs/main/evaluation/{model_id}_predictions.csv",
+    "feature_nonzero_counts": {
+      "M1": 19,
+      "M2": 19,
+      "M3": 533
+    }
+  },
+  {
+    "case_id": "C03",
+    "menu_id": 12492,
+    "case_type": "相邻时期共同误判",
+    "true_date": "1900-04-20",
+    "true_year": 1900,
+    "true_period": "1900s",
+    "split": "test",
+    "location": "Wilson College Alumnae Association",
+    "status": "complete",
+    "duplicate_group": "g12492",
+    "n_unique_dishes": 14,
+    "dish_text": "almonds\nblue point oysters\nbonbons\ncafe noir\nconsomme en tasse\ncoquilles of crab meat\nfancy glace\nfilet of beef\nfrench peas\nfromage\nolives\nroast quail\nsalad flanders\ntoasted crackers",
+    "original_dish_names": "Almonds\nBlue Point Oysters\nBonbons\nCOQUILLES OF CRAB MEAT\nCafe noir\nConsomme en Tasse\nFANCY GLACE\nFrench peas\nFromage\nOlives\nRoast Quail\nSALAD, FLANDERS\nfilet of beef\ntoasted crackers",
+    "text_sha256": "5294bba68ddc3086a529416327fafbd2b1c8558a57b3d1096b99a4405d316d85",
+    "predictions": {
+      "B0": "1900s",
+      "M1": "pre1900",
+      "M2": "pre1900",
+      "M3": "pre1900"
+    },
+    "selection_reason": "真实 1900 年，三种学习系统都预测为 pre1900；多数类基准本例正确。",
+    "interpretation_limit": "1900 是人为分类边界；不能认为菜名在该年发生突变，也不能据单个词确定错判原因。",
+    "input_source": "data/processed/menus_model.csv.gz",
+    "prediction_source": "experiments/round3/runs/main/evaluation/{model_id}_predictions.csv",
+    "feature_nonzero_counts": {
+      "M1": 27,
+      "M2": 27,
+      "M3": 354
+    }
+  },
+  {
+    "case_id": "C04",
+    "menu_id": 12555,
+    "case_type": "字符系统正确、词系统错误",
+    "true_date": "1900-08-21",
+    "true_year": 1900,
+    "true_period": "1900s",
+    "split": "test",
+    "location": "Long Beach Hotel",
+    "status": "complete",
+    "duplicate_group": "g12555",
+    "n_unique_dishes": 20,
+    "dish_text": "biscuits fortoni\nbouchees a la cardinal\ncoffee\ncrackers and cheese\nelixir de volaille a la cavour\nfilet de boeuf pique renaissance\nfruit\ngherkins\ngreen corn\nlittle necks\nmedaillon of bluefish a la laguipierre\nnew lima beans\nolives\npetits fours\nphiladelphia spring chicken roti a la casserole\npotatoes croquettes\nsalade romaine\nsapho punch\nsliced cucumbers\nsliced tomatoes",
+    "original_dish_names": "Biscuits Fortoni\nBouchees a la Cardinal\nCoffee\nCrackers and Cheese\nElixir de Volaille a la Cavour\nFilet de Boeuf Pique, Renaissance\nFruit\nGherkins\nGreen Corn\nLittle Necks\nMedaillon of Bluefish a la Laguipierre\nNew Lima Beans\nOlives\nPetits fours\nPhiladelphia Spring Chicken, Roti a la Casserole\nPotatoes Croquettes\nSAPHO PUNCH\nSLICED CUCUMBERS\nSalade Romaine\nSliced Tomatoes",
+    "text_sha256": "bc091da605f4f2316d3ad2f1c2d50b28cd3f33fbd9a4aab3f3736f30b1dcdbbe",
+    "predictions": {
+      "B0": "1900s",
+      "M1": "pre1900",
+      "M2": "pre1900",
+      "M3": "1900s"
+    },
+    "selection_reason": "仅 M3 在三个学习系统中判对；B0 也因猜多数类而正确。",
+    "interpretation_limit": "不能据这一例推断字符表示整体更好，或断言某个拼写片段导致纠正。",
+    "input_source": "data/processed/menus_model.csv.gz",
+    "prediction_source": "experiments/round3/runs/main/evaluation/{model_id}_predictions.csv",
+    "feature_nonzero_counts": {
+      "M1": 46,
+      "M2": 46,
+      "M3": 700
+    }
+  },
+  {
+    "case_id": "C05",
+    "menu_id": 14343,
+    "case_type": "词系统正确、字符系统错误",
+    "true_date": "1901-06-28",
+    "true_year": 1901,
+    "true_period": "1900s",
+    "split": "test",
+    "location": "Kappa Alpha",
+    "status": "complete",
+    "duplicate_group": "g14343",
+    "n_unique_dishes": 19,
+    "dish_text": "amandes salee\napollinaris\nasperges en branches viniagrette\ncafe noir\nceleri\ncigarettes\nconcombre pommes parisienne\nconsomme printaniere\ncotlettes d agneau de printeps\nfromage d oka\ngateaux assortis\nolives\npetit bombes mitralieuse\npetit clovises\npluvier roti sur canape\npunch surprise\nsegars\ntomate farcie\ntruite au blue sauce cardinal",
+    "original_dish_names": "Amandes salee\nApollinaris\nAsperges en Branches Viniagrette\nCafe noir\nCeleri\nCigarettes\nConcombre Pommes Parisienne\nConsomme, Printaniere\nCotlettes d'Agneau de Printeps\nFromage d'Oka\nGateaux Assortis\nOlives\nPetit Bombes Mitralieuse\nPetit Clovises\nPluvier Roti Sur Canape\nPunch Surprise\nSegars\nTomate Farcie\nTruite au Blue, Sauce Cardinal",
+    "text_sha256": "4c23b5aeb8f540de0f992971a05eafa93cce43654226bca1a6a10de498183eee",
+    "predictions": {
+      "B0": "1900s",
+      "M1": "1900s",
+      "M2": "1900s",
+      "M3": "pre1900"
+    },
+    "selection_reason": "M1/M2 判对，M3 误判为 pre1900；作为 C04 的反向对照。",
+    "interpretation_limit": "不能据这一例否定所有字符模型；本轮也没有检验其他字符配置。",
+    "input_source": "data/processed/menus_model.csv.gz",
+    "prediction_source": "experiments/round3/runs/main/evaluation/{model_id}_predictions.csv",
+    "feature_nonzero_counts": {
+      "M1": 39,
+      "M2": 39,
+      "M3": 643
+    }
+  },
+  {
+    "case_id": "C06",
+    "menu_id": 30750,
+    "case_type": "词表覆盖失败与较远时期误判",
+    "true_date": "1935-12-08",
+    "true_year": 1935,
+    "true_period": "1920_1939",
+    "split": "test",
+    "location": "Galicia Center",
+    "status": "complete",
+    "duplicate_group": "g30750",
+    "n_unique_dishes": 8,
+    "dish_text": "kαφφεσ aργυροκαστρου\nμαγειριτσα κονιτσησ\nοινοσ αργυροχασρου\nορεχτιχα πρεθεξησ\nπιττεσ πωγωνιου\nσαλατα δρυινουποεεωσ\nτυροσ δωδωνησ\nψητο μετσοθου",
+    "original_dish_names": "Kαφφὲς — 'Aργυροκάστρου \nΜαγειρίτσα -- Κονίτσης.\nΟινος -- Αργυροχασρου.\nΟρεχτιχα -- Πρεθεξης.\nΠιττες -- Πωγωνιου.\nΣαλάτα -- Δρυϊνουπόεεως.\nΤυρος -- Δωδωνης.\nΨητο -- Μετσοθου.",
+    "text_sha256": "d28e20f57dcf94b20fa73b9bb698d66ef1af5ba1baa2b2e901683c80c1aa4ed8",
+    "predictions": {
+      "B0": "1900s",
+      "M1": "1960plus",
+      "M2": "1960plus",
+      "M3": "1960plus"
+    },
+    "selection_reason": "三种学习系统均错，保存模型对本例的 TF-IDF 都是全零；文本以希腊字母为主并夹杂拉丁字母。",
+    "interpretation_limit": "不是理解该语言后的年代判断；不能声称字符特征已解决所有语言覆盖问题。",
+    "input_source": "data/processed/menus_model.csv.gz",
+    "prediction_source": "experiments/round3/runs/main/evaluation/{model_id}_predictions.csv",
+    "feature_nonzero_counts": {
+      "M1": 0,
+      "M2": 0,
+      "M3": 0
+    }
+  }
+]

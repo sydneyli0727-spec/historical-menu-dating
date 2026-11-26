@@ -1,0 +1,14 @@
+{
+  "frozen_utc": "2026-11-08T08:03:37.615180+00:00",
+  "selection_sha256": "08b97fe2850bc8419ccabac9faabf9b5226ce77de879f812cd36779698d278ea",
+  "models": {
+    "B0": "745ab5faad33e693e8ba33379ea24a417de88917c7d02f59d71a03fb08e0c2a7",
+    "M1": "d8bf7878f3e6c079c48af30e43bb0ac6014ba4587821ca56e202bb7bf85eece2",
+    "M2": "ade3f2fabb8459d280bc91a327574bf7ee8c3a0a72527b91975e55776418c1be",
+    "M3": "a32f81fa218fbdea6b4a0de6daaf4bbb9a74439883eeb4bb41fefcd6845846f6"
+  },
+  "final_train_id_hash": "657dfd7a96aa59eab4c9e11af282f99d38f4a1678389f42157a946413fde74ae",
+  "final_train_n": 13551,
+  "all_systems_same_training_ids": true,
+  "test_evaluated": false
+}

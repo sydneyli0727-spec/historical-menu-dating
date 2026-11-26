@@ -1,0 +1,9 @@
+# Use CPython 3.12 (64-bit). The first seven pins are the recorded Round 3 versions.
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.15.1
+scikit-learn==1.6.1
+joblib==1.4.2
+psutil==7.2.2
+threadpoolctl==3.5.0
+matplotlib==3.10.8

@@ -1,0 +1,8 @@
+{
+  "utc": "2026-11-08T08:07:21.408299+00:00",
+  "rule": "Macro-F1 and balanced accuracy unavailable when subset lacks any of the six classes",
+  "changed_predictions": false,
+  "core_metrics_changed": false,
+  "raw_source": "location_proxy_comparison.csv",
+  "validated_output": "location_proxy_comparison_validated.csv"
+}

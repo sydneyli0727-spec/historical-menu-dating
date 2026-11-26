@@ -1,0 +1,46 @@
+{
+  "url": "https://s3.amazonaws.com/menusdata.nypl.org/gzips/2021_08_01_07_01_17_data.tgz",
+  "attempt_utc": "2026-11-08T05:39:48.680965+00:00",
+  "expected_md5": "db6126724de939a5481e3160a2d67d15",
+  "source": "Project Brief.docx; ClickHouse dataset documentation",
+  "http_status": 200,
+  "http_headers": {
+    "x-amz-request-id": "2EPWMDKDKG3Q96V5",
+    "x-amz-id-2": "ysCmpjHZXgYLK/gWJbWOE1PmTSRBtsYVzdMb8hVXAL9IQHKEwVvjUE57tvz9uT2bgpi60e4Xu3hjY7eJtBcnAlBj4sRxJ9tJ",
+    "Content-Length": "36600119",
+    "Accept-Ranges": "bytes",
+    "Date": "Sun, 08 Nov 2026 05:39:52 GMT",
+    "Server": "AmazonS3",
+    "Last-Modified": "Sun, 01 Aug 2021 07:04:46 GMT",
+    "ETag": "\"dd83509909459b60fd8613d9984ff516-7\"",
+    "Content-Type": "text/csv",
+    "Content-Disposition": "attachment",
+    "Connection": "close"
+  },
+  "bytes": 36600119,
+  "md5": "db6126724de939a5481e3160a2d67d15",
+  "sha256": "030567b56d7e91e77e3dd8d7d1044cd976dd53e8dcfe8d3720194c75bc8cfaf3",
+  "members": [
+    {
+      "name": "Dish.csv",
+      "bytes": 26771092,
+      "sha256": "5e2e0bb892fc0983c75e5c8910e16230b1e225d22b48fb54e03dca297be81f6d"
+    },
+    {
+      "name": "Menu.csv",
+      "bytes": 3235982,
+      "sha256": "dce1c4e00c2ac6c549bd8f3d6434d6a26c4ab84efbc130f53b50595c7a6d6fef"
+    },
+    {
+      "name": "MenuItem.csv",
+      "bytes": 118648263,
+      "sha256": "8165494a8302c8142d390ddff85bdc0375e08b8941f2c8e7ff79c4a2cc09bcdc"
+    },
+    {
+      "name": "MenuPage.csv",
+      "bytes": 4671001,
+      "sha256": "a08d4c483b72408befda503043b19d92e2918fa4b294cce2d53055ba7ac75461"
+    }
+  ],
+  "status": "success"
+}

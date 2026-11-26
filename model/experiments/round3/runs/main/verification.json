@@ -1,0 +1,56 @@
+{
+  "verified_utc": "2026-11-08T08:14:35.837305+00:00",
+  "status": "passed",
+  "checks": {
+    "protected_existing_files_unchanged": 61,
+    "freeze_selection_refit_evaluation_chronology_valid": true,
+    "frozen_configs_and_results_hashes_valid": true,
+    "cv_learning_fits": 27,
+    "all_recorded_fits_converged": true,
+    "all_systems_same_final_training_and_test_ids": true,
+    "recomputed_metrics": {
+      "B0": {
+        "accuracy": 0.4154617881380938,
+        "macro_f1": 0.0978389271072198,
+        "balanced_accuracy": 0.16666666666666666
+      },
+      "M1": {
+        "accuracy": 0.8084980820300973,
+        "macro_f1": 0.785772255761202,
+        "balanced_accuracy": 0.7932571392684475
+      },
+      "M2": {
+        "accuracy": 0.7999409855414576,
+        "macro_f1": 0.7815753560969109,
+        "balanced_accuracy": 0.7966824308854666
+      },
+      "M3": {
+        "accuracy": 0.8055473591029803,
+        "macro_f1": 0.7797057814384692,
+        "balanced_accuracy": 0.7840735092688392
+      }
+    },
+    "training_only_idf_error": {
+      "M1": 0.0,
+      "M2": 0.0,
+      "M3": 0.0
+    },
+    "M1_M2_identical_word_vocabulary_and_idf": true,
+    "empty_feature_menu_ids": {
+      "M1": [
+        30750
+      ],
+      "M2": [
+        30750
+      ],
+      "M3": [
+        30750
+      ]
+    },
+    "local_linear_explanations_match_decision_contrasts": true,
+    "handoff_metrics_and_class_coverage_valid": true,
+    "new_eda_or_presentation_files_created": false,
+    "real_development_menu_example": 12463
+  },
+  "note": "Post-evaluation integrity checks only; no training or model reselection."
+}

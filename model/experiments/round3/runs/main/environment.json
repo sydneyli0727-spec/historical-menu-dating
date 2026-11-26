@@ -1,0 +1,16 @@
+{
+  "utc": "2026-11-08T08:01:14.125228+00:00",
+  "python": "3.13.1 (tags/v3.13.1:0671451, Dec  3 2024, 19:06:28) [MSC v.1942 64 bit (AMD64)]",
+  "executable": "D:\\python\\python.exe",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "cpu_logical_threads": 24,
+  "physical_memory_gib": 15.73764419555664,
+  "versions": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scipy": "1.15.1",
+    "sklearn": "1.6.1",
+    "joblib": "1.4.2"
+  },
+  "gpu_used": false
+}

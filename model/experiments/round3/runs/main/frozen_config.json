@@ -1,0 +1,109 @@
+{
+  "protocol_id": "round3_legacy_duplicate_grouped_v1",
+  "status": "frozen_before_round3_training",
+  "seed": 2026,
+  "labels": [
+    "pre1900",
+    "1900s",
+    "1910s",
+    "1920_1939",
+    "1940_1959",
+    "1960plus"
+  ],
+  "periods": [
+    [
+      1800,
+      1899
+    ],
+    [
+      1900,
+      1909
+    ],
+    [
+      1910,
+      1919
+    ],
+    [
+      1920,
+      1939
+    ],
+    [
+      1940,
+      1959
+    ],
+    [
+      1960,
+      2021
+    ]
+  ],
+  "models": [
+    "B0",
+    "M1",
+    "M2",
+    "M3"
+  ],
+  "source_dataset": "data/processed/menus_model.csv.gz",
+  "source_split": "outputs/models/split_assignments.csv",
+  "cv": {
+    "n_splits": 3,
+    "groups": "duplicate_group",
+    "shuffle": true
+  },
+  "C_candidates": [
+    0.3,
+    1.0,
+    3.0
+  ],
+  "selection": "Per model: maximum mean CV Macro-F1, exact tie -> smaller C. Preselected system: maximum validation Macro-F1, exact tie -> M1 then M2 then M3. Never select using test.",
+  "word_tfidf": {
+    "analyzer": "word",
+    "ngram_range": [
+      1,
+      1
+    ],
+    "min_df": 3,
+    "max_features": 40000,
+    "sublinear_tf": true,
+    "norm": "l2",
+    "strip_accents": "unicode",
+    "lowercase": true,
+    "token_pattern": "(?u)\\b[^\\W\\d_]{2,}\\b"
+  },
+  "character_tfidf": {
+    "analyzer": "char_wb",
+    "ngram_range": [
+      3,
+      5
+    ],
+    "min_df": 3,
+    "max_features": 100000,
+    "sublinear_tf": true,
+    "norm": "l2",
+    "lowercase": true
+  },
+  "svm": {
+    "class_weight": "balanced",
+    "max_iter": 10000,
+    "tol": 0.0001,
+    "dual": "auto"
+  },
+  "logistic_regression": {
+    "class_weight": "balanced",
+    "solver": "lbfgs",
+    "penalty": "l2",
+    "max_iter": 2000,
+    "tol": 0.0001
+  },
+  "execution": {
+    "blas_threads": 4,
+    "sequential_models": true,
+    "dense_feature_matrix": false
+  },
+  "final_training": "Refit every system on identical train+validation menu IDs (13551 expected); legacy test excluded from fitting and selection.",
+  "test_history": "Test examined in Round 1 and discussed in Round 2; frozen legacy exploratory benchmark, not a new untouched external test.",
+  "additional_analysis": {
+    "bootstrap": false,
+    "new_models": false,
+    "unseen_location_proxy": "After final evaluation, subset test predictions by normalized location name absent from final train+validation, excluding unknown/generic names. Descriptive proxy only; no entity-resolved independent institutional benchmark or tuning."
+  }
+}

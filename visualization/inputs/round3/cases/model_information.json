@@ -1,0 +1,46 @@
+[
+  {
+    "model_id": "B0",
+    "method": "Majority Classifier",
+    "model_file": "experiments/round3/runs/main/models/B0.joblib",
+    "sha256": "745ab5faad33e693e8ba33379ea24a417de88917c7d02f59d71a03fb08e0c2a7",
+    "estimator": "DummyClassifier",
+    "C": null,
+    "feature_count": 0,
+    "representation": "none",
+    "validation_preselected": false
+  },
+  {
+    "model_id": "M1",
+    "method": "Word TF-IDF + Linear SVM",
+    "model_file": "experiments/round3/runs/main/models/M1.joblib",
+    "sha256": "d8bf7878f3e6c079c48af30e43bb0ac6014ba4587821ca56e202bb7bf85eece2",
+    "estimator": "LinearSVC",
+    "C": 0.3,
+    "feature_count": 17197,
+    "representation": "word unigram",
+    "validation_preselected": false
+  },
+  {
+    "model_id": "M2",
+    "method": "Word TF-IDF + Logistic Regression",
+    "model_file": "experiments/round3/runs/main/models/M2.joblib",
+    "sha256": "ade3f2fabb8459d280bc91a327574bf7ee8c3a0a72527b91975e55776418c1be",
+    "estimator": "LogisticRegression",
+    "C": 3.0,
+    "feature_count": 17197,
+    "representation": "word unigram",
+    "validation_preselected": true
+  },
+  {
+    "model_id": "M3",
+    "method": "Character TF-IDF + Linear SVM",
+    "model_file": "experiments/round3/runs/main/models/M3.joblib",
+    "sha256": "a32f81fa218fbdea6b4a0de6daaf4bbb9a74439883eeb4bb41fefcd6845846f6",
+    "estimator": "LinearSVC",
+    "C": 1.0,
+    "feature_count": 84191,
+    "representation": "character char_wb 3-5",
+    "validation_preselected": false
+  }
+]

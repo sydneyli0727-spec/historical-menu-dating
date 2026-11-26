@@ -1,0 +1,5 @@
+model_id,accuracy,macro_f1,balanced_accuracy,n,final_train_n,transform_predict_seconds,model_bytes,empty_feature_documents,feature_count,evaluation_role,method,selected_C,preselected_on_validation
+B0,0.4154617881380938,0.0978389271072198,0.1666666666666666,3389,13551,0.0001172999909613,636,0,0,legacy_exploratory,Majority,0.0,False
+M1,0.8084980820300973,0.785772255761202,0.7932571392684475,3389,13551,0.3474628999974811,923043,1,17197,legacy_exploratory,Word TF-IDF + Linear SVM,0.3,False
+M2,0.7999409855414576,0.7815753560969109,0.7966824308854666,3389,13551,0.3444363000016892,982960,1,17197,legacy_exploratory,Word TF-IDF + Logistic Regression,3.0,True
+M3,0.8055473591029803,0.7797057814384692,0.7840735092688392,3389,13551,3.282615000003716,4099645,1,84191,legacy_exploratory,Character TF-IDF + Linear SVM,1.0,False

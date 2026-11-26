@@ -1,0 +1,22 @@
+{
+  "frozen_utc": "2026-11-08T08:02:44.900004+00:00",
+  "source_config_sha256": "78226011e9117425de0ba1d731d3613d442da8e7ff3bc32550381dd8b880f1d7",
+  "chosen_C": {
+    "M1": 0.3,
+    "M2": 3.0,
+    "M3": 1.0
+  },
+  "preselected_system": "M2",
+  "selection_rule": "Per model: maximum mean CV Macro-F1, exact tie -> smaller C. Preselected system: maximum validation Macro-F1, exact tie -> M1 then M2 then M3. Never select using test.",
+  "cv_summary_sha256": "5c568f6ac307692681d6aca7e8ff939de880fb2512c711e6429640ea98decbd2",
+  "validation_comparison_sha256": "85897f47f034bea3ebf16d44c4044eba871b2b2bb183d189c31beb6354e964e1",
+  "model_selection_used_test": false,
+  "learning_cv_fit_count": 27,
+  "train_id_hash": "fc4d7858396e796f1588fa292f218025dec139ee38c4a56a3d4e994089b58992",
+  "validation_id_hash": "b0bfd1ae4a8462c1f97367f5c7240ea2dc43198942c4f72458431543f4b0fef2",
+  "selection_code_sha256": {
+    "common.py": "849fc12e42beef10005098f3959e765bd015ca2f3eed7130350d6865012336a8",
+    "freeze.py": "08f8778c5560756567baaa06dc17e5a7083b602a9efe2e737ecf699074c03e59",
+    "train.py": "1800f7f153187edecfc3d2fd659bdccafb2319c873feaabec05ad156db4cec91"
+  }
+}
